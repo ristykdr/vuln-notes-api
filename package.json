@@ -8,7 +8,7 @@
         "test": "node --check server.js"
     },
     "dependencies": {
-        "express": "4.17.1",
+        "express": "4.22.0",
         "lodash": "4.17.19",
         "jsonwebtoken": "8.5.1",
         "axios": "0.21.1"
